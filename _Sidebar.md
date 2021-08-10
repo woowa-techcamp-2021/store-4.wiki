@@ -1,0 +1,23 @@
+## 팀, 프로젝트
+- [팀 목표, 방향성](https://github.com/woowa-techcamp-2021/store-4/wiki/1.-%ED%8C%80-%EB%AA%A9%ED%91%9C,-%EB%B0%A9%ED%96%A5%EC%84%B1)
+- [그라운드 룰](https://github.com/woowa-techcamp-2021/store-4/wiki/2.-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [개발 룰](https://github.com/woowa-techcamp-2021/store-4/wiki/3.-%EA%B0%9C%EB%B0%9C-%EB%A3%B0)
+- [사용 툴, 기술](https://github.com/woowa-techcamp-2021/store-4/wiki/4.-%EC%82%AC%EC%9A%A9-%ED%88%B4,-%EA%B8%B0%EC%88%A0)
+
+## 기술 공유
+### 개발 방법론
+- [애자일](https://github.com/woowa-techcamp-2021/store-4/wiki/%EC%95%A0%EC%9E%90%EC%9D%BC)
+
+### 상태관리
+- [Redux](https://github.com/woowa-techcamp-2021/store-4/wiki/(%EC%9E%84%EC%8B%9C)-Redux-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0)
+- [MobX](https://github.com/woowa-techcamp-2021/store-4/wiki/MobX)
+- [Zustand](https://github.com/woowa-techcamp-2021/store-4/wiki/Zustand)
+- [ReactQuery](https://github.com/woowa-techcamp-2021/store-4/wiki/React-Query)
+- [SWR](https://github.com/woowa-techcamp-2021/store-4/wiki/SWR)
+- [Recoil](https://github.com/woowa-techcamp-2021/store-4/wiki/Recoil)
+
+### 그 외
+- [테스트](https://github.com/woowa-techcamp-2021/store-4/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8)
+
+## 팀 활동
+- [데일리 스크럼](https://github.com/woowa-techcamp-2021/store-4/wiki/%ED%8C%80-%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D)
