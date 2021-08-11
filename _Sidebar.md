@@ -18,6 +18,7 @@
 
 ### 그 외
 - [테스트](https://github.com/woowa-techcamp-2021/store-4/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8)
+- [webpack asset module](https://github.com/woowa-techcamp-2021/store-4/wiki/Webpack-asset-module)
 
 ## 팀 활동
 - [데일리 스크럼](https://github.com/woowa-techcamp-2021/store-4/wiki/%ED%8C%80-%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D)
