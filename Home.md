@@ -17,7 +17,7 @@
 - [그라운드 룰](https://github.com/woowa-techcamp-2021/store-4/wiki/2.-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [개발 룰](https://github.com/woowa-techcamp-2021/store-4/wiki/3.-%EA%B0%9C%EB%B0%9C-%EB%A3%B0)
 
-### 사용한 기술 (써보면서 정리할 것이 있으면 문서를 별도로 만들어도 좋을 것 같아요)
+### 사용한 기술
 - React
 - TypeScript
 - 추가 예정
