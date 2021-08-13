@@ -5,6 +5,12 @@
 - [사용 툴, 기술](https://github.com/woowa-techcamp-2021/store-4/wiki/4.-%EC%82%AC%EC%9A%A9-%ED%88%B4,-%EA%B8%B0%EC%88%A0)
 - [ERD 설계](https://github.com/woowa-techcamp-2021/store-4/wiki/ERD-%EC%84%A4%EA%B3%84)
 
+## 스프린트
+<details>
+  <summary>1차 스프린트</summary>
+  <a href="https://github.com/woowa-techcamp-2021/store-4/wiki/1%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D">1차 스프린트 계획</a>
+</details>
+
 ## 기술 공유
 ### 개발 방법론
 - [애자일](https://github.com/woowa-techcamp-2021/store-4/wiki/%EC%95%A0%EC%9E%90%EC%9D%BC)
