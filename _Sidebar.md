@@ -8,7 +8,9 @@
 ## 스프린트
 <details>
   <summary>1차 스프린트</summary>
-  <a href="https://github.com/woowa-techcamp-2021/store-4/wiki/1%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D">1차 스프린트 계획</a>
+  <ul>
+    <li><a href="https://github.com/woowa-techcamp-2021/store-4/wiki/1%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D">1차 스프린트 계획</a></li>
+  </ul>
 </details>
 
 ## 기술 공유
