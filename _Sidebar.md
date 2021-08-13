@@ -18,7 +18,7 @@
 - [애자일](https://github.com/woowa-techcamp-2021/store-4/wiki/%EC%95%A0%EC%9E%90%EC%9D%BC)
 
 ### 상태관리
-- [Redux](https://github.com/woowa-techcamp-2021/store-4/wiki/(%EC%9E%84%EC%8B%9C)-Redux-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0)
+- [Redux](https://github.com/woowa-techcamp-2021/store-4/wiki/Redux-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0)
 - [MobX](https://github.com/woowa-techcamp-2021/store-4/wiki/MobX)
 - [Zustand](https://github.com/woowa-techcamp-2021/store-4/wiki/Zustand)
 - [ReactQuery](https://github.com/woowa-techcamp-2021/store-4/wiki/React-Query)
