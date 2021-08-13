@@ -180,7 +180,8 @@ render() {
 ```
 
 ### 귀찮은 점.
-
+- store 를 props 로 계속 넘겨주어야한다.
+- boilerplate 코드가 많다.
 ```jsx
 class App extends Component {
 	render() {
@@ -192,7 +193,4 @@ class App extends Component {
 		);
 	}
 }
-
-- store 를 props 로 계속 넘겨주어야한다.
-- boilerplate 코드가 많다.
 ```
