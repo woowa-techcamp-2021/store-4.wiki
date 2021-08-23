@@ -20,6 +20,12 @@
     <li><a href="https://github.com/woowa-techcamp-2021/store-4/wiki/2%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%EB%B7%B0-&-%ED%9A%8C%EA%B3%A0">2차 스프린트 리뷰 & 회고</a></li>
   </ul>
 </details>
+<details>
+  <summary>3차 스프린트</summary>
+  <ul>
+    <li><a href="https://github.com/woowa-techcamp-2021/store-4/wiki/3%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D">3차 스프린트 계획</a></li>
+  </ul>
+</details>
 
 ## 기술 공유
 ### 개발 방법론
