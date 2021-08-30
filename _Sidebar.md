@@ -5,6 +5,14 @@
 - [사용 툴, 기술](https://github.com/woowa-techcamp-2021/store-4/wiki/4.-%EC%82%AC%EC%9A%A9-%ED%88%B4,-%EA%B8%B0%EC%88%A0)
 - [ERD 설계](https://github.com/woowa-techcamp-2021/store-4/wiki/ERD-%EC%84%A4%EA%B3%84)
 
+## 기술적 과제 해결
+
+<ul>
+  <li><a href="https://github.com/woowa-techcamp-2021/store-4/wiki/Store%EC%99%80-Router%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%83%81%ED%92%88%EB%AA%A9%EB%A1%9D-querystring-%EA%B4%80%EB%A6%AC">Store와 Router를 사용한 상품목록 querystring 관리</a></li>
+  <li><a href="https://github.com/woowa-techcamp-2021/store-4/wiki/%EC%98%88%EC%99%B8-%EC%B2%98%EB%A6%AC">예외 처리</a></li>
+  <li><a href="https://github.com/woowa-techcamp-2021/store-4/wiki/%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC-%EA%B5%AC%EC%A1%B0">상태관리 구조</a></li>
+</ul>
+
 ## 스프린트
 <details>
   <summary>1차 스프린트</summary>
