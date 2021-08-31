@@ -18,9 +18,18 @@
 - [개발 룰](https://github.com/woowa-techcamp-2021/store-4/wiki/3.-%EA%B0%9C%EB%B0%9C-%EB%A3%B0)
 
 ### 사용한 기술
-- React
 - TypeScript
-- 추가 예정
+- React
+- styled-components
+- MobX
+- Testing Library
+- Jest
+- Express
+- TypeORM
+- MySQL
+- AWS EC2, S3
+- Nginx
+- Github Actions
 
 ### 활동 기록
 - [일지](https://github.com/woowa-techcamp-2021/store-4/wiki/%ED%8C%80-%ED%99%9C%EB%8F%99-%EA%B8%B0%EB%A1%9D)
