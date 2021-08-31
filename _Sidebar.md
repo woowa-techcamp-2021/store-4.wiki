@@ -4,6 +4,7 @@
 - [개발 룰](https://github.com/woowa-techcamp-2021/store-4/wiki/3.-%EA%B0%9C%EB%B0%9C-%EB%A3%B0)
 - [사용 툴, 기술](https://github.com/woowa-techcamp-2021/store-4/wiki/4.-%EC%82%AC%EC%9A%A9-%ED%88%B4,-%EA%B8%B0%EC%88%A0)
 - [ERD 설계](https://github.com/woowa-techcamp-2021/store-4/wiki/ERD-%EC%84%A4%EA%B3%84)
+- [최종 회고](https://github.com/woowa-techcamp-2021/store-4/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
 
 ## 기술적 과제 해결
 
